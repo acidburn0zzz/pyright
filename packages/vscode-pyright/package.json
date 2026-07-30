@@ -1577,17 +1577,17 @@
     },
     "dependencies": {
         "vscode-jsonrpc": "^9.0.0-next.5",
-        "vscode-languageclient": "^10.0.0-next.12",
+        "vscode-languageclient": "^10.1.0",
         "vscode-languageserver": "^10.0.0-next.10",
         "vscode-languageserver-protocol": "^3.17.6-next.10"
     },
     "devDependencies": {
         "@types/node": "^22.10.5",
         "@types/vscode": "^1.90.0",
-        "@vscode/vsce": "^2.32.0",
-        "copy-webpack-plugin": "^11.0.0",
+        "@vscode/vsce": "^3.9.2",
+        "copy-webpack-plugin": "^14.0.0",
         "esbuild-loader": "^3.2.0",
-        "shx": "^0.3.4",
+        "shx": "^0.4.0",
         "ts-loader": "^9.5.1",
         "typescript": "~5.5.4",
         "webpack": "^5.97.1",
