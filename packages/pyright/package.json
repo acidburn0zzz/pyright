@@ -27,9 +27,9 @@
     },
     "devDependencies": {
         "@types/node": "^22.10.5",
-        "copy-webpack-plugin": "^11.0.0",
+        "copy-webpack-plugin": "^14.0.0",
         "esbuild-loader": "^3.2.0",
-        "shx": "^0.3.4",
+        "shx": "^0.4.0",
         "ts-loader": "^9.5.1",
         "typescript": "~5.5.4",
         "webpack": "^5.97.1",
